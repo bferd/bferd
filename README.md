@@ -28,6 +28,7 @@ deployment (A rating on securityheaders.com).
 <!-- PR-STATUS:START -->
 | PR | Status |
 |---|---|
+| [dedsxc/mcp-frigate#85 – feat: add frigate_get_camera_config tool](https://github.com/dedsxc/mcp-frigate/pull/85) | ![PR status](https://img.shields.io/github/pulls/detail/state/dedsxc/mcp-frigate/85) |
 | [grimmory-tools/grimmory#3099 – fix(oidc): ignore userinfo responses with a malformed Content-Type](https://github.com/grimmory-tools/grimmory/pull/3099) | ![PR status](https://img.shields.io/github/pulls/detail/state/grimmory-tools/grimmory/3099) |
 | [transmute-app/transmute#336 – feat: show upload progress bar with shimmer while uploading](https://github.com/transmute-app/transmute/pull/336) | ![PR status](https://img.shields.io/github/pulls/detail/state/transmute-app/transmute/336) |
 | [apache/guacamole-client#1262 – GUACAMOLE-2350: Map mouse back and forward buttons and include them in the mouse button mask.](https://github.com/apache/guacamole-client/pull/1262) | ![PR status](https://img.shields.io/github/pulls/detail/state/apache/guacamole-client/1262) |
@@ -41,5 +42,4 @@ deployment (A rating on securityheaders.com).
 | [ljmerza/homepass#9 – Feat - Add configurable info text for guest pages](https://github.com/ljmerza/homepass/pull/9) | ![PR status](https://img.shields.io/github/pulls/detail/state/ljmerza/homepass/9) |
 | [ljmerza/homepass#5 – Add per-link option to show remaining uses on the guest page](https://github.com/ljmerza/homepass/pull/5) | ![PR status](https://img.shields.io/github/pulls/detail/state/ljmerza/homepass/5) |
 | [dedsxc/mcp-frigate#69 – fix: honor FRIGATE_SERVER_HOST and FRIGATE_SERVER_PORT in SSE mode](https://github.com/dedsxc/mcp-frigate/pull/69) | ![PR status](https://img.shields.io/github/pulls/detail/state/dedsxc/mcp-frigate/69) |
-| [mealie-recipes/mealie#8652 – feat: associated recipes in organizer edit dialogs](https://github.com/mealie-recipes/mealie/pull/8652) | ![PR status](https://img.shields.io/github/pulls/detail/state/mealie-recipes/mealie/8652) |
 <!-- PR-STATUS:END -->
