@@ -28,6 +28,9 @@ deployment (A rating on securityheaders.com).
 <!-- PR-STATUS:START -->
 | PR | Status |
 |---|---|
+| [bferd/redline#9 – Add Buy Me a Coffee sponsor button](https://github.com/bferd/redline/pull/9) | ![PR status](https://img.shields.io/github/pulls/detail/state/bferd/redline/9) |
+| [bferd/redline#8 – Add PR checks, AI use section and AGENTS.md](https://github.com/bferd/redline/pull/8) | ![PR status](https://img.shields.io/github/pulls/detail/state/bferd/redline/8) |
+| [bferd/redline#6 – Add tests, community files and Action updates](https://github.com/bferd/redline/pull/6) | ![PR status](https://img.shields.io/github/pulls/detail/state/bferd/redline/6) |
 | [cbcoutinho/nextcloud-mcp-server#2111 – feat(photos): add tools for Nextcloud Photos albums](https://github.com/cbcoutinho/nextcloud-mcp-server/pull/2111) | ![PR status](https://img.shields.io/github/pulls/detail/state/cbcoutinho/nextcloud-mcp-server/2111) |
 | [dedsxc/mcp-frigate#85 – feat: add frigate_get_camera_config tool](https://github.com/dedsxc/mcp-frigate/pull/85) | ![PR status](https://img.shields.io/github/pulls/detail/state/dedsxc/mcp-frigate/85) |
 | [grimmory-tools/grimmory#3099 – fix(oidc): ignore userinfo responses with a malformed Content-Type](https://github.com/grimmory-tools/grimmory/pull/3099) | ![PR status](https://img.shields.io/github/pulls/detail/state/grimmory-tools/grimmory/3099) |
@@ -37,8 +40,4 @@ deployment (A rating on securityheaders.com).
 | [ljmerza/homepass#16 – Colors: seven global colors and a contrast-aware palette](https://github.com/ljmerza/homepass/pull/16) | ![PR status](https://img.shields.io/github/pulls/detail/state/ljmerza/homepass/16) |
 | [ljmerza/homepass#15 – Link branding: per-link logo, title, eyebrow and colours](https://github.com/ljmerza/homepass/pull/15) | ![PR status](https://img.shields.io/github/pulls/detail/state/ljmerza/homepass/15) |
 | [community-scripts/ProxmoxVE#18116 – fix: Linkwarden - clear Yarn berry cache after install and update- #18115](https://github.com/community-scripts/ProxmoxVE/pull/18116) | ![PR status](https://img.shields.io/github/pulls/detail/state/community-scripts/ProxmoxVE/18116) |
-| [ljmerza/homepass#11 – Feat: Add per-link section heading names and a collapse lock](https://github.com/ljmerza/homepass/pull/11) | ![PR status](https://img.shields.io/github/pulls/detail/state/ljmerza/homepass/11) |
-| [mealie-recipes/mealie#8800 – fix: start reverse proxy sign-in when login is reached from a public page](https://github.com/mealie-recipes/mealie/pull/8800) | ![PR status](https://img.shields.io/github/pulls/detail/state/mealie-recipes/mealie/8800) |
-| [community-scripts/ProxmoxVE#18006 – feat(mealie): add reverse proxy auth settings to mealie.env](https://github.com/community-scripts/ProxmoxVE/pull/18006) | ![PR status](https://img.shields.io/github/pulls/detail/state/community-scripts/ProxmoxVE/18006) |
-| [ljmerza/homepass#9 – Feat - Add configurable info text for guest pages](https://github.com/ljmerza/homepass/pull/9) | ![PR status](https://img.shields.io/github/pulls/detail/state/ljmerza/homepass/9) |
 <!-- PR-STATUS:END -->
