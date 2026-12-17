@@ -28,6 +28,7 @@ deployment (A rating on securityheaders.com).
 <!-- PR-STATUS:START -->
 | PR | Status |
 |---|---|
+| [bferd/redline#12 – Duplicates organizer, Compare for duplicates, cross-disk moves](https://github.com/bferd/redline/pull/12) | ![PR status](https://img.shields.io/github/pulls/detail/state/bferd/redline/12) |
 | [bferd/redline#11 – README: disc finder, sets, output folder, SD target, overwrite](https://github.com/bferd/redline/pull/11) | ![PR status](https://img.shields.io/github/pulls/detail/state/bferd/redline/11) |
 | [bferd/redline#10 – Disc finder scores, delete and compare, multi-disc sets, output folder, SD target](https://github.com/bferd/redline/pull/10) | ![PR status](https://img.shields.io/github/pulls/detail/state/bferd/redline/10) |
 | [bferd/redline#9 – Add Buy Me a Coffee sponsor button](https://github.com/bferd/redline/pull/9) | ![PR status](https://img.shields.io/github/pulls/detail/state/bferd/redline/9) |
@@ -40,5 +41,4 @@ deployment (A rating on securityheaders.com).
 | [apache/guacamole-client#1262 – GUACAMOLE-2350: Map mouse back and forward buttons and include them in the mouse button mask.](https://github.com/apache/guacamole-client/pull/1262) | ![PR status](https://img.shields.io/github/pulls/detail/state/apache/guacamole-client/1262) |
 | [apache/guacamole-server#732 – GUACAMOLE-2350: Add back and forward mouse button flags and send them to RDP as extended mouse events](https://github.com/apache/guacamole-server/pull/732) | ![PR status](https://img.shields.io/github/pulls/detail/state/apache/guacamole-server/732) |
 | [ljmerza/homepass#16 – Colors: seven global colors and a contrast-aware palette](https://github.com/ljmerza/homepass/pull/16) | ![PR status](https://img.shields.io/github/pulls/detail/state/ljmerza/homepass/16) |
-| [ljmerza/homepass#15 – Link branding: per-link logo, title, eyebrow and colours](https://github.com/ljmerza/homepass/pull/15) | ![PR status](https://img.shields.io/github/pulls/detail/state/ljmerza/homepass/15) |
 <!-- PR-STATUS:END -->
