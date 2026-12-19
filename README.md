@@ -28,6 +28,7 @@ deployment (A rating on securityheaders.com).
 <!-- PR-STATUS:START -->
 | PR | Status |
 |---|---|
+| [bferd/redline#14 – Shared job and disc naming, one row per duplicate group, GPU log, in-page confirms](https://github.com/bferd/redline/pull/14) | ![PR status](https://img.shields.io/github/pulls/detail/state/bferd/redline/14) |
 | [bferd/redline#13 – Update README for duplicates Compare and Organize](https://github.com/bferd/redline/pull/13) | ![PR status](https://img.shields.io/github/pulls/detail/state/bferd/redline/13) |
 | [bferd/redline#12 – Duplicates organizer, Compare for duplicates, cross-disk moves](https://github.com/bferd/redline/pull/12) | ![PR status](https://img.shields.io/github/pulls/detail/state/bferd/redline/12) |
 | [bferd/redline#11 – README: disc finder, sets, output folder, SD target, overwrite](https://github.com/bferd/redline/pull/11) | ![PR status](https://img.shields.io/github/pulls/detail/state/bferd/redline/11) |
@@ -40,5 +41,4 @@ deployment (A rating on securityheaders.com).
 | [grimmory-tools/grimmory#3099 – fix(oidc): ignore userinfo responses with a malformed Content-Type](https://github.com/grimmory-tools/grimmory/pull/3099) | ![PR status](https://img.shields.io/github/pulls/detail/state/grimmory-tools/grimmory/3099) |
 | [transmute-app/transmute#336 – feat: show upload progress bar with shimmer while uploading](https://github.com/transmute-app/transmute/pull/336) | ![PR status](https://img.shields.io/github/pulls/detail/state/transmute-app/transmute/336) |
 | [apache/guacamole-client#1262 – GUACAMOLE-2350: Map mouse back and forward buttons and include them in the mouse button mask.](https://github.com/apache/guacamole-client/pull/1262) | ![PR status](https://img.shields.io/github/pulls/detail/state/apache/guacamole-client/1262) |
-| [apache/guacamole-server#732 – GUACAMOLE-2350: Add back and forward mouse button flags and send them to RDP as extended mouse events](https://github.com/apache/guacamole-server/pull/732) | ![PR status](https://img.shields.io/github/pulls/detail/state/apache/guacamole-server/732) |
 <!-- PR-STATUS:END -->
